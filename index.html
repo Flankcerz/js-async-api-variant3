@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Movie Search</h1>
+        <div class="controls">
+            <input type="text" id="search-input" placeholder="Введіть назву фільму..." autocomplete="off">
+            <button id="watchlist-btn">Мій Watchlist ⭐</button>
+        </div>
+    </header>
+
+    <main id="movie-grid" class="movie-grid">
+        </main>
+
+    <div id="movie-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
